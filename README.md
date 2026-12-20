@@ -1,5 +1,10 @@
 # Solis Session Studio
 
+## Live demo
+
+https://upwork-demo-w1279-m-audio-sessions.vercel.app
+
+
 A demo of the generation side of Solis: four onboarding answers become a personal guided-visualization script, and every further session steers away from the images already used.
 
 ## What it demonstrates
