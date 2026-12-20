@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+@config '../tailwind.config.ts';
+
+@layer base {
+  html { color-scheme: light; -webkit-text-size-adjust: 100%; }
+  body { background: theme(colors.sky); color: theme(colors.ink); }
+  button:not(:disabled), select, label:has(input[type='radio']) { cursor: pointer; }
+  :focus-visible { outline: 2px solid theme(colors.ember); outline-offset: 2px; }
+  ::selection { background: theme(colors.sun); color: theme(colors.ink); }
+  dialog::backdrop { background: rgb(22 35 59 / 0.55); }
+}
+
+@keyframes sweep { from { transform: translateX(-100%); } to { transform: translateX(400%); } }
+.sweep { animation: sweep 1.8s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .sweep { animation: none; width: 100%; opacity: 0.5; } }
